@@ -1,0 +1,16 @@
+# Node modules
+node_modules/
+
+# File environment
+.env
+
+# Log files
+*.log
+
+# Sistem file
+.DS_Store
+Thumbs.db
+
+# Uploads lokal
+uploads/
+"node_modules/" 
